@@ -23,7 +23,7 @@ const DetailsSection: React.FC = () => {
                                 <p className="neon-highlight"><strong className="font-semibold text-gray-200 w-20 inline-block">일정:</strong> 2025년 9월 15일 (월) 10:00 ~ 17:00</p>
                                 <p className="neon-highlight"><strong className="font-semibold text-gray-200 w-20 inline-block">장소:</strong> 구루피플스 (서울 서초구 방배로15길 7 2층)</p>
                                 <p><strong className="font-semibold text-gray-200 w-20 inline-block">교육비:</strong> 400,000원 (VAT 별도, 중식 제공)</p>
-                                <p><strong className="font-semibold text-gray-200 w-20 inline-block">준비물:</strong> 개인 노트북, 구글 계정, ChatGPT/Gemini 유료 계정</p>
+                                <p><strong className="font-semibold text-gray-200 w-20 inline-block">준비물:</strong> 개인 노트북, ChatGPT 유료 계정</p>
                                 <p><strong className="font-semibold text-gray-200 w-20 inline-block">정원:</strong> 단 7명 (소수 정예 선착순 마감)</p>
                             </div>
                         </div>

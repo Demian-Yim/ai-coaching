@@ -36,6 +36,14 @@ const HeroSection: React.FC = () => {
         return () => clearInterval(timer);
     }, []);
 
+    const handleScrollToDetails = (event: React.MouseEvent<HTMLAnchorElement>) => {
+        event.preventDefault();
+        const detailsSection = document.getElementById('details');
+        if (detailsSection) {
+            detailsSection.scrollIntoView({ behavior: 'smooth' });
+        }
+    };
+
     const intervalLabels: { [key: string]: string } = {
         days: '일',
         hours: '시간',
@@ -76,10 +84,11 @@ const HeroSection: React.FC = () => {
                         <div className="flex flex-wrap justify-center items-center gap-4">
                             {timerComponents.filter(Boolean).length > 0 ? timerComponents : <span>코칭이 시작되었습니다!</span>}
                         </div>
-                         <p className="text-md text-gray-400 mt-4">일정: 2025년 9월 15일 (월) 10:00</p>
+                         <p className="text-md neon-highlight mt-4">일정: 2025년 9월 15일 (월) 10:00</p>
+                         <p className="text-md neon-highlight mt-2">장소: 구루피플스 (방배역/내방역 6분)</p>
                     </div>
 
-                    <a href="#details" className="cta-button inline-block bg-indigo-600 text-white font-bold text-lg px-10 py-4 rounded-lg shadow-lg">
+                    <a href="#details" onClick={handleScrollToDetails} className="cta-button inline-block bg-indigo-600 text-white font-bold text-lg px-10 py-4 rounded-lg shadow-lg">
                         🎟️ 소수 정예 코칭 (단 7명)
                     </a>
                 </div>
